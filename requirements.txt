@@ -1,0 +1,7 @@
+numpy
+pandas
+torch
+streamlit
+matplotlib
+opencv-python
+kociemba
